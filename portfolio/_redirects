@@ -1,0 +1,5 @@
+# Netlify: keep the old URLs working after the files were reorganized.
+/education   /pages/education.html                  301
+/project     /pages/projects/register-form.html     301
+/project2    /pages/projects/grade-evaluator.html   301
+/project3    /pages/projects/slamnote.html          301
